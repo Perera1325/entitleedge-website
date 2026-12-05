@@ -33,6 +33,19 @@ const chathuraSkills = [
   { icon: "⚡", label: "Disruption & Prolongation Claims" },
 ];
 
+const taarishSkills = [
+  { icon: "💼", label: "Project & Programme Management" },
+  { icon: "📅", label: "Project Planning & Scheduling" },
+  { icon: "💰", label: "Commercial & Cost Management" },
+  { icon: "🛡️", label: "Risk & Change Management" },
+  { icon: "📊", label: "Project Performance & Controls" },
+  { icon: "🤝", label: "Contract & Procurement Management" },
+  { icon: "🏛️", label: "Project Governance & Assurance" },
+  { icon: "👥", label: "Stakeholder Management" },
+  { icon: "🖥️", label: "Digital Transformation & Analytics" },
+  { icon: "🎯", label: "Project Delivery & Strategy" },
+];
+
 export default function AboutPage() {
   return (
     <>
@@ -75,15 +88,18 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      {/* ─── Meet the Specialist ─── */}
+      {/* ─── Meet the Team ─── */}
       <Section background="light" style={{ position: 'relative', overflow: 'hidden' }}>
         <AnimatedBackground variant="dots" theme="light" />
         <div className="container" style={{ position: 'relative', zIndex: 1 }}>
           <FadeIn>
             <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1rem' }}>
-              <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'var(--accent)', fontWeight: 700 }}>The Specialist</span>
+              <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'var(--accent)', fontWeight: 700 }}>Our People</span>
             </div>
-            <h2 style={{ marginBottom: '3rem' }}>Meet the team</h2>
+            <h2 style={{ marginBottom: '1rem' }}>Meet the team</h2>
+            <p style={{ color: 'var(--secondary)', maxWidth: '720px', marginBottom: '3rem' }}>
+              A team of experienced professionals delivering project management, commercial and construction advisory solutions across complex infrastructure and engineering projects.
+            </p>
           </FadeIn>
 
           {/* ─── Animated Profile Card ─── */}
@@ -153,6 +169,65 @@ export default function AboutPage() {
                   </div>
 
 
+                </div>
+              </div>
+            </div>
+          </FadeIn>
+
+          {/* ─── Taarish Punwani ─── */}
+          <FadeIn>
+            <div className={teamStyles.profileCardOuter} style={{ marginTop: '2.5rem' }}>
+              <div className={teamStyles.orb1} />
+              <div className={teamStyles.orb2} />
+              <div className={teamStyles.orb3} />
+
+              <div className={teamStyles.profileCardInner}>
+                <div className={teamStyles.photoCol}>
+                  <div className={teamStyles.photoFrame}>
+                    <div className={teamStyles.photoRing} />
+                    <div className={teamStyles.photoRing2} />
+                    <div className={teamStyles.photoWrapper}>
+                      <Image
+                        src="/images/taarish-punwani.png"
+                        alt="Taarish Punwani, Project Management Consultant"
+                        width={180}
+                        height={180}
+                        style={{ objectFit: 'cover', width: '100%', height: '100%' }}
+                      />
+                    </div>
+                  </div>
+                  <div className={teamStyles.credentialBadges}>
+                    {['CAPM', 'BEng', 'BCompSc'].map((c) => (
+                      <span key={c} className={teamStyles.credBadge} style={{ textTransform: 'none' }}>{c}</span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className={teamStyles.detailsCol}>
+                  <div className={teamStyles.nameBlock}>
+                    <h3 className={teamStyles.name}>Taarish Punwani</h3>
+                    <div className={teamStyles.titleTags}>
+                      <span className={teamStyles.titleTag}>Project Management Consultant</span>
+                      <span className={teamStyles.titleTagSecondary}>Commercial Management</span>
+                      <span className={teamStyles.titleTagSecondary}>Project &amp; Programme Advisory</span>
+                    </div>
+                  </div>
+
+                  <p className={teamStyles.bio}>
+                    Taarish is a project management professional with experience across complex, large-scale infrastructure and engineering projects. His expertise spans the project lifecycle, including project planning, commercial management, financial performance, risk management, governance and delivery strategy.
+                  </p>
+                  <p className={teamStyles.bio}>
+                    Combining an engineering background with strong commercial acumen and advanced digital capabilities, Taarish takes a practical, solutions-driven approach to managing projects. He is passionate about helping organisations navigate complexity, improve delivery certainty, optimise project performance and achieve successful outcomes.
+                  </p>
+
+                  <div className={teamStyles.skillGrid}>
+                    {taarishSkills.map((s) => (
+                      <div key={s.label} className={teamStyles.skillChip}>
+                        <span className={teamStyles.skillIcon}>{s.icon}</span>
+                        <span>{s.label}</span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>

@@ -141,7 +141,7 @@ export default function ContactForm() {
                     <a href="mailto:info@entitleedgeadvisory.com" style={{ color: 'var(--accent)', textDecoration: 'none' }}>info@entitleedgeadvisory.com</a>
                   </p>
                   <p style={{ color: 'var(--white)', marginBottom: '1rem', fontSize: '0.95rem' }}>
-                    Southbank, Melbourne, Australia
+                    Australia
                   </p>
                   <p style={{ color: 'var(--white)', marginBottom: '1rem' }}>
                     <a href="https://www.linkedin.com/company/entitleedge-advisory/?viewAsMember=true" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', textDecoration: 'none' }}>LinkedIn</a>
