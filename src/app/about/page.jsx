@@ -188,7 +188,7 @@ export default function AboutPage() {
                     <div className={teamStyles.photoRing2} />
                     <div className={teamStyles.photoWrapper}>
                       <Image
-                        src="/images/taarish-punwani.png"
+                        src="/images/taarish-punwani-2.jpg"
                         alt="Taarish Punwani, Project Management Consultant"
                         width={180}
                         height={180}
